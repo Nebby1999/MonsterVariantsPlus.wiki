@@ -1,5 +1,6 @@
-RoR2 has it's enemies split up in different tiers, going from normal Enemies, MiniBosses and Bosses.
-Below is a list dictates what enemy goes in what tier, if the enemy has variants, the enemy's name will be a clickable link that'll send you to it's respective Wiki Page.
+Below is a list of every single enemy/living creature in vanilla Risk of Rain.
+Entries that are tinted in blue mean that there are variants added by MV+, and clicking said Entries will bring you to said Enemy's variants page, where each variant can be found.
+
 The Modded Enemy list lists enemies that require a mod to appear, clicking the (mod) part will bring you to it's Thunderstore page.
 
 # Enemy List
