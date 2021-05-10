@@ -43,9 +43,9 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 * Twisted Scavenger
 
 # Modded Enemies
-* Archaic Wisp (mod)
-* Clay Men (mod)
-* Ancient Wisp (mod)
+* [Ancient Wisp](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Ancient-Wisp-Variants) [(mod)](https://thunderstore.io/package/Moffein/Ancient_Wisp/)
+* [Archaic Wisp](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Archaic-Wisp-Variants) [(mod)](https://thunderstore.io/package/Nebby/ArchaicWisps/)
+* [Clay Men](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Clay-Man-Variants) [(mod)](https://thunderstore.io/package/Moffein/Clay_Men/)
 
 # Other Variants
 * Queen's Gland Beetle Guards
