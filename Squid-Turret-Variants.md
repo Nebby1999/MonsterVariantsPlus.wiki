@@ -1,0 +1,2 @@
+# Chaingun Squid
+# Sniper Squid
