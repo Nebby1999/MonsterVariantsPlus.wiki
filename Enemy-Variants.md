@@ -26,19 +26,19 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 * Void REaver
 
 # Boss List
-* Beetle Queen
-* Clay Dunestrider
-* Grandparent
+* [Beetle Queen](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Beetle-Queen-Variants)
+* [Clay Dunestrider](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Grandparent-Variants)
+* [Grandparent](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Grandparent-Variants)
 * Grovetender
 * Imp Overlord
 * Magma Worm
 * Overloading Worm
-* Scavenger
-* Solus Control Unit
-* Stone Titan
+* [Scavenger](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Scavenger-Variants)
+* [Solus Control Unit](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Solus-Control-Unit-Variants)
+* [Stone Titan](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Stone-Titan-Variants)
 * Wandering Vagrant
-* Alloy Worship Unit
-* Aurelionite
+* [Alloy Worship Unit](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Alloy-Worship-Unit-Variants)
+* [Aurelionite](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Aurelionite-Variants)
 * Mithrix
 * Twisted Scavenger
 
