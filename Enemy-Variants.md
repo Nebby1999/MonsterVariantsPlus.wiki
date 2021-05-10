@@ -23,7 +23,7 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 * [Parent](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Parent-Variants)
 * [Solus Probe](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Solus-Probe-Variants)
 * Stone Golem
-* Void REaver
+* [Void Reaver](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Void-Reaver-Variants)
 
 # Boss List
 * [Beetle Queen](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Beetle-Queen-Variants)
