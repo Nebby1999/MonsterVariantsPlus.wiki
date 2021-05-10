@@ -6,5 +6,8 @@
 [Item Reward System](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Item-Reward-System)
 
 # Enemy Variants
-# MiniBoss Variants
+[Enemy List](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Enemy-Variants#enemy-list)
 # Boss Variants
+[Boss List](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Enemy-Variants#boss-list)
+# Mod Variants
+[List](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Enemy-Variants#boss-list)
