@@ -10,4 +10,6 @@
 # Boss Variants
 [Boss List](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Enemy-Variants#boss-list)
 # Mod Variants
-[List](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Enemy-Variants#boss-list)
+[Enemy List](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Enemy-Variants#boss-list)
+# Other Variants
+[Creature List](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Enemy-Variants#other-variants)
