@@ -48,5 +48,5 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 * [Clay Men](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Clay-Man-Variants) [(mod)](https://thunderstore.io/package/Moffein/Clay_Men/)
 
 # Other Variants
-* Queen's Gland Beetle Guards
-* Squid Turret
+* [Queen's Gland Beetle Guards](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Queen's-Gland-Beetle-Guard-Variants)
+* [Squid Turret](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Squid-Turret-Variants)
