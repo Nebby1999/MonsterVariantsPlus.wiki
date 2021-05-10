@@ -1,27 +1,27 @@
 RoR2 has it's enemies split up in different tiers, going from normal Enemies, MiniBosses and Bosses.
 Below is a list dictates what enemy goes in what tier, if the enemy has variants, the enemy's name will be a clickable link that'll send you to it's respective Wiki Page.
-The Modded Enemy list lists enemies that require a mod to appear, clicking the (mod) part will bring you to it's thunderstore page.
+The Modded Enemy list lists enemies that require a mod to appear, clicking the (mod) part will bring you to it's Thunderstore page.
 
 # Enemy List
 * Alloy Vulture
 * Beetle
 * Beetle Guard
-* Bighorn Bison
-* Brass Contraption
-* Clay Templar
-* Elder Lemurian
-* Greater Wisp
-* Hermit Crab
-* Imp
+* [Bighorn Bison](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Bighorn-Bison-Variants)
+* [Brass Contraption](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Brass-Contraption-Variants)
+* [Clay Templar](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Clay-Templar-Variants)
+* [Elder Lemurian](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Elder-Lemurian-Variants)
+* [Greater Wisp](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Greater-Wisp-Variants)
+* [Hermit Crab](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Hermit-Crab-Variants)
+* [Imp](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Imp-Variants)
 * Jellyfish
 * Lemurian
-* Lesser Wisp
+* [Lesser Wisp](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Lesser-Wisp-Variants)
 * Lunar Exploder
 * Lunar Golem
 * Lunar Wisp
-* Mini Mushrum
-* Parent
-* Solus Probe
+* [Mini Mushrum](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Mini-Mushrum-Variants)
+* [Parent](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Parent-Variants)
+* [Solus Probe](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Solus-Probe-Variants)
 * Stone Golem
 * Void REaver
 
