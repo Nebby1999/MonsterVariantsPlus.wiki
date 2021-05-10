@@ -46,3 +46,7 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 * Archaic Wisp (mod)
 * Clay Men (mod)
 * Ancient Wisp (mod)
+
+# Other Variants
+* Queen's Gland Beetle Guards
+* Squid Turret
