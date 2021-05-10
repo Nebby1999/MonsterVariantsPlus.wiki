@@ -1,16 +1,30 @@
 RoR2 has it's enemies split up in different tiers, going from normal Enemies, MiniBosses and Bosses.
 Below is a list dictates what enemy goes in what tier, if the enemy has variants, the enemy's name will be a clickable link that'll send you to it's respective Wiki Page.
-If an enemy on the list has the afix  (Mod), it means that the enemy itself is added by a mod and as such, to encounter it's variants you need a mod installed.
+The Modded Enemy list lists enemies that require a mod to appear, clicking the (mod) part will bring you to it's thunderstore page.
 
 # Enemy List
-# MiniBoss List
-* Stone Golem
-* Parent
+* Alloy Vulture
+* Beetle
 * Beetle Guard
+* Bighorn Bison
+* Brass Contraption
 * Clay Templar
 * Elder Lemurian
 * Greater Wisp
-* Archaic Wisp (Mod)
+* Hermit Crab
+* Imp
+* Jellyfish
+* Lemurian
+* Lesser Wisp
+* Lunar Exploder
+* Lunar Golem
+* Lunar Wisp
+* Mini Mushrum
+* Parent
+* Solus Probe
+* Stone Golem
+* Void REaver
+
 # Boss List
 * Beetle Queen
 * Clay Dunestrider
@@ -27,3 +41,8 @@ If an enemy on the list has the afix  (Mod), it means that the enemy itself is a
 * Aurelionite
 * Mithrix
 * Twisted Scavenger
+
+# Modded Enemies
+* Archaic Wisp (mod)
+* Clay Men (mod)
+* Ancient Wisp (mod)
