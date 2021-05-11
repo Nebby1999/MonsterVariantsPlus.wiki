@@ -7,6 +7,7 @@ A Tiny variation of the Lesser Wisp enemy, Leastest Wisps may seem like a genera
 - 500% Attack Speed
 - 110% Damage
 - Has 5 Alien Heads
+
 Tips: 
 > Fighting a Leastest wisp is all about knowing where they are, due to their diminute size and high pitched attack sound, theyre easily identifiable.
 
@@ -22,6 +23,7 @@ An unique variant of the Lesser Wisp, designed to be a greater threat than an Al
 - 125% Size
 - 500% Health
 - Fires Archaic Wisp Fireballs
+
 Tips:
 > The Variant emits a unique Pink Fire instead of the Lesser Wisp's Red-Orange Fire.
 
