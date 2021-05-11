@@ -1,7 +1,6 @@
 # Steel Contraption
 A hulking steel colored contraption, the steel contraption is caracterized by it's tanky, high damage output.
 - 7% Spawn Chance
-- 100% Size
 - 150% Health
 - 50% Movement Speed
 - 75% Attack Speed
@@ -17,7 +16,7 @@ A smaller variant of the brass contraption, caracterized by it's swift movements
 - 50% Health
 - 200% Movement Speed
 - 200% Attack Speed
-- 50% Damage
+- 75% Damage
 - Has 1 Alien Head
 
 Tips:
