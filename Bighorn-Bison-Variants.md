@@ -5,5 +5,4 @@ A black bighorn bison characterized by it's large size, dealing large amounts of
 - 75% Health
 - 200% Movement Speed
 - 200% Attack Speed
-- 70% Damage
 - Has 2 Brilliant Behemoths
