@@ -28,7 +28,7 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 
 # Boss List
 * [Beetle Queen](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Beetle-Queen-Variants)
-* [Clay Dunestrider](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Grandparent-Variants)
+* [Clay Dunestrider](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Clay-Dunestrider-Variants)
 * [Grandparent](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Grandparent-Variants)
 * Grovetender
 * Imp Overlord
