@@ -24,5 +24,7 @@ An unique variant of the Lesser Wisp, designed to be a greater threat than an Al
 - Fires Archaic Wisp Fireballs
 Tips:
 > The Variant is fairly tanky due to their high healthpool, use hard hitting abilities or items to take them down quickly.
+
 > The Variant, unlike it's similar counterpart, the Almost-But-Not-Quite-Greater Wisp, Telegraphs it's attack via drawing a ray towards it's target, similar to a regular Lesser Wisp.
+
 > The Variant takes time to charge it's Fireball.
