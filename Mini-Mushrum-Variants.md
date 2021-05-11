@@ -21,6 +21,7 @@ A Green, Tiny mini mushrum, centering itself in healing nearby enemies.
 
 Tips:
 > The healer shroom heals itself quickly due to their bustling fungus, providing ample healing as well for nearby enemies.
+
 > It's low damage and low attack speed causes it to start healing as it casts a Spore Bomb
 # Mama-Shroom
 A Massive Mini Mushrum, the Mama-Shroom works as an extremely tanky healer by using bustling fungus and an aegis
@@ -35,4 +36,5 @@ A Massive Mini Mushrum, the Mama-Shroom works as an extremely tanky healer by us
 Tips:
 
 > Due to their -50 armor, a Mama-Shroom takes roughly 25% Extra Damage, use hard hitting attacks
+
 > It does not move, causing it's bustling fungus to be almost always active, the healing rate is enough to create a barrier thanks to the Aegis it has.
