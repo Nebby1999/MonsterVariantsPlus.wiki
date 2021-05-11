@@ -1,7 +1,7 @@
 # Enraged Wisp
 Tired of it's banishment, the Enraged Archaic wisp is known for it's temper, causing it to Enrage at any point in time.
 - 4% Spawn Chance
--50 Armor
+- -50 Armor
 
 Tips:
 # Amalgamated Ancient Wisp
