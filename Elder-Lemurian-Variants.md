@@ -7,7 +7,7 @@ A fully grown up Flamethrower Lemurian, the Incinerating Elder Lemurian is chara
 - 750% Damage
 - -10 Armor
 - Has 5 Brilliant Behemoths
-- It's fireball volley attack is replaced by a single fireball.
+- It's fireball volley attack is replaced by a 5 fireball burst.
 Tips:
 > Fighting an Incinerating Elder Lemurian is all about keeping distance. due to it's brilliant behemoth and high damage output, it's flamethrower attack is incredibly deadly.
 
