@@ -12,3 +12,9 @@ A Hard Hitting squid turret, dealing large amounts of damage every now and then 
 - 10% Attack Speed
 - 1000% Damage
 - -100 Armor
+
+# Cannon Squid (N.Y.I)
+
+# Lunar Squid (N.Y.I)
+
+# Time Bomb Squid (N.Y.I)
