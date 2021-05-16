@@ -5,9 +5,12 @@ A hulking steel colored contraption, the steel contraption is caracterized by it
 - 50% Movement Speed
 - 75% Attack Speed
 - 150% Damage
+- 25 Armor
+- Instead of a trio of Brass balls, the steel contraption attacks with a single, massive brass Ball.
 
 Tips:
 > The steel contraption's low movement speed and attack speed gives the player a larger window to evade it's metal spheres.
+> Be sure to have good mobility options since it's massive brass ball can be hard to dodge
 
 # Aluminum Contraption
 A smaller variant of the brass contraption, caracterized by it's swift movements and their white-ish color
