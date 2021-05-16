@@ -20,7 +20,7 @@ A smaller variant of the brass contraption, caracterized by it's swift movements
 - 200% Movement Speed
 - 200% Attack Speed
 - 75% Damage
-- Has 1 Alien Head
+- Has 2 Alien Heads
 
 Tips:
 > Despite it's lower damage, it's high attack speed causes it's metal spheres to travel faster than a regular brass contraption, making these specially dangerous when they're equiped with Kjaro or Runald's Bands.
