@@ -1,5 +1,5 @@
 # Artifact of Variance
-The Artifact of Variance is a new Artifact added by Monster Variants +
+The Artifact of Variance is a new Artifact added by MVP
 When enabled, it iterates thru every single VariantHandler component, and multiplies the VariantHandler's SpawnRate value by a certain value determined in the Config File. Effectively Increasing Variant SpawnRate
 
 
