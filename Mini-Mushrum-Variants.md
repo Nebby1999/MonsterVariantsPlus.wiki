@@ -3,13 +3,15 @@ A Blue, medium sized Mini Mushrum, the AD-Shroom is a variant that specializes i
 - 6% Spawn Chance
 - 75% Size
 - 1000% Attack Speed
-- 6.2% Damage
+- 0% Damage
 - Has 10 Alien Heads
+- Has a Shattering Justice
 
 Tips:
 > The AD-Shroom quickly litters the ground with slowing AOE Fields, kill it quickly to avoid making the area around you impossible to traverse
 
-> The AD-Shroom by itself doesnt deal much damage, but it's a dangerous foe when it becomes an Elite due to their Spores rapidly inflicting the Elite's Special Abilities.
+> While an AD-Shroom deals no damage, theyre still dangerous via opening opportunities for other enemies to strike the player, and inflincting Shattering Justice's Broken Armor.
+
 # Healer-Shroom
 A Green, Tiny mini mushrum, centering itself in healing nearby enemies.
 - 10% Spawn Chance
