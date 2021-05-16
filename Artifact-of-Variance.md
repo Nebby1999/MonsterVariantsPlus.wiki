@@ -34,7 +34,3 @@ When the Artifact is disabled, the game automatically sets each Variant's spawn 
 
 ## Increased Rewards
 While the Artifact of Variance by itself doesnt increase rewards, there is a config option which multiplies all rewards by the Variant Spawn Rate Multiplier. this is Disabled by Default.
-
-## Showcase Video
-(Note, in this case, the spawn rate multiplier was set to 1000, effectively causing all VariantHandler's SpawnRates to be set to 100.)
-![](https://www.youtube.com/watch?v=sHErNuBD69E)
