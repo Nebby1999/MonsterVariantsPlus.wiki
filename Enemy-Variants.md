@@ -23,7 +23,7 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 * [Mini Mushrum](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Mini-Mushrum-Variants)
 * [Parent](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Parent-Variants)
 * [Solus Probe](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Solus-Probe-Variants)
-* Stone Golem
+* [Stone Golem](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Stone-Golem-Variants)
 * [Void Reaver](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Void-Reaver-Variants)
 
 # Boss List
