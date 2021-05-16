@@ -37,4 +37,4 @@ While the Artifact of Variance by itself doesnt increase rewards, there is a con
 
 ## Showcase Video
 (Note, in this case, the spawn rate multiplier was set to 1000, effectively causing all VariantHandler's SpawnRates to be set to 100.)
-[](https://www.youtube.com/watch?v=sHErNuBD69E)
+![](https://www.youtube.com/watch?v=sHErNuBD69E)
