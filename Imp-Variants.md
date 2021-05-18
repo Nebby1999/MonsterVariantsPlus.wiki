@@ -8,7 +8,7 @@ The Bruiser imp is characterized by it's slightly larger size, and the fact that
 - Has 3 Crowbars
 - Cannot Teleport
 
-# Ichor Imp (N.Y.I)
+# Ichor Imp
 The Ichor imp is a rare variant of the regular imp. characterized by it's yellow eye and sickly appearance, the Ichor imp applies Blight instead of Bleed with it's attack.
 - 5% Spawn Chance
 - 10 Armor
