@@ -19,4 +19,16 @@ A Smaller, swift version of the Archaic Wisp.
 - 250% Attack Speed
 - Has 2 Alien Heads
 
-# Amalgamated Archaic Wisp (N.Y.I)
+# Archaic Stone Wisp
+An incredibly dangerous opponent, the Archaic Stone Wisp is part of the Stone Wisp Family, sharing it's unique abilities. However, unlike the Lesser and the Greater Stone Wisps, the Archaic Stone Wisp's energy is far greater, letting them charge Stone Titan MegaLasers with ease.
+- 2% Spawn Chance
+- 150% Size
+- 200% Health
+- 50% Movement Speed
+- Fires Two Stone Titan MegaLasers, one in each hand.
+
+Tips: 
+
+> Try finding Cover ASAP, Never underestimate an Archaic Stone Wisp's Lasers, since they will easily melt thru any player with ease.
+
+> The Lasers can be easily avoided by staying near the Wisp and running in circles, the wisp cannot rotate fast enough to keep the lasers locked onto you.
