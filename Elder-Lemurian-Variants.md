@@ -14,7 +14,7 @@ Tips:
 
 > The Incinerating Lemurian's fireballs might be small, but their explosion radius is still considerable.
 
-# Ghost of Runald (N.Y.I)
+# Ghost of Runald
 The ghost of the once alive Runald, now bound to Petrichor V to haunt the areas to find it's killers. easily recognizable by the bands theyre wearing and their spectral appearance
 - 4% Spawn Chance
 - 150% Size
@@ -24,9 +24,7 @@ The ghost of the once alive Runald, now bound to Petrichor V to haunt the areas 
 - Has 5 Old War Stealthkits
 - Always Spawns as a Glacial Elite
 
-Tips:
-
-# Ghost of Kjaro (N.Y.I)
+# Ghost of Kjaro
 The ghost of the once alive Kjaro, now bound to Petrichor V to haunt the areas to find it's killers. easily recognizable by the bands theyre wearing and their spectral appearance
 - 4% Spawn Chance
 - 150% Size
