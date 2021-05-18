@@ -1,3 +1,5 @@
+(Note: MVP Has support for MysticItems. if you have MysticItems in your mod list, the Legendary Mask equipment will have a chance to spawn the following Variants) 
+
 # Aeonic Wisp
 A Beefier version of the Archaic Wisp, with devastating explosive fireballs.
 - 4% Spawn Chance
