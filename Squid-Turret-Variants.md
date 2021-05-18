@@ -13,8 +13,22 @@ A Hard Hitting squid turret, dealing large amounts of damage every now and then 
 - 1000% Damage
 - -100 Armor
 
-# Cannon Squid (N.Y.I)
+# Cannon Squid
+A Squid turret that has 2 Brilliant Behemoth, that's about it tbh
+- 3% Spawn Chance
+- 150% Size
+- 25% Attack Speed
+- 250% Damage
+- Has 2 Brilliant Behemoths
 
 # Lunar Squid (N.Y.I)
+A Squid Turret that has a single Visions of Heresy.
+- 4% Spawn Chance
+- 150% Damage
 
 # Time Bomb Squid (N.Y.I)
+A Squid Turret that does not attack, instead, it triggers a nova explosion on death.
+- 2% Spawn Chance
+- 60% Size
+- 150% Damage
+- 0% Attack Speed
