@@ -21,12 +21,12 @@ A Squid turret that has 2 Brilliant Behemoth, that's about it tbh
 - 250% Damage
 - Has 2 Brilliant Behemoths
 
-# Lunar Squid (N.Y.I)
+# Lunar Squid
 A Squid Turret that has a single Visions of Heresy.
 - 4% Spawn Chance
 - 150% Damage
 
-# Time Bomb Squid (N.Y.I)
+# Time Bomb Squid
 A Squid Turret that does not attack, instead, it triggers a nova explosion on death.
 - 2% Spawn Chance
 - 60% Size
