@@ -33,7 +33,7 @@ Tips:
 
 > The Variant takes time to charge it's Fireball.
 
-#Lesser Stone Wisp
+# Lesser Stone Wisp
 Powered by the mysterious forces that power the Golems, the Lesser Stone Wisp is a tanky variation of a Lesser Wisp, known for it's large size, bright flames, and it's ability to channel the energy from the ground into a devastating laser, much like a normal Stone Golem.
 - 2% Spawn Chance
 - 150% Size
