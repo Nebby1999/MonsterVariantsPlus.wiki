@@ -32,3 +32,17 @@ Tips:
 > The Variant, unlike it's similar counterpart, the Almost-But-Not-Quite-Greater Wisp, Telegraphs it's attack via drawing a ray towards it's target, similar to a regular Lesser Wisp.
 
 > The Variant takes time to charge it's Fireball.
+
+#Lesser Stone Wisp
+Powered by the mysterious forces that power the Golems, the Lesser Stone Wisp is a tanky variation of a Lesser Wisp, known for it's large size, bright flames, and it's ability to channel the energy from the ground into a devastating laser, much like a normal Stone Golem.
+- 2% Spawn Chance
+- 150% Size
+- 800% Health
+- 75% Movement Speed
+- 100% Attack Speed
+- 10 Armor
+- Shoots Stone Golem Lasers
+
+Tips:
+
+> Despite having no noticeable damage increase, the laser itself deals around the same damage as a regular stone golem's lasers, handle Stone Wisps with Care.
