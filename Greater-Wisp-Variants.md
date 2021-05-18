@@ -17,8 +17,6 @@ A smaller variant of the Greater Wisp, attacking quickly with it's fireballs.
 - 250% Attack Speed
 - Has 2 Alien Heads
 
-Tips:
-
 # Greater Stone Wisp
 A Greater variation of the Lesser Stone Wisp, just like it, the Greater Stone Wisp has the same characteristics, such as being powered by the same energy as the golems. a Greater Stone Wisp's Fireballs are replaced by two Stone golem Lasers.
 - 2% Spawn Chance
