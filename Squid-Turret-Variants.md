@@ -31,4 +31,4 @@ A Squid Turret that does not attack, instead, it triggers a nova explosion on de
 - 2% Spawn Chance
 - 60% Size
 - 150% Damage
-- 0% Attack Speed
+- Cannot Attack
