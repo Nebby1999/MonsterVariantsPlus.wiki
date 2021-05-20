@@ -4,9 +4,10 @@ A fully grown up Flamethrower Lemurian, the Incinerating Elder Lemurian is chara
 - 125% Size
 - 200% Movement Speed
 - 3000% Attack Speed
-- 750% Damage
+- 200% Damage
 - -10 Armor
-- Has 5 Brilliant Behemoths
+- Has 2 Brilliant Behemoths
+- Has 20 Focus Crystals
 - It's fireball volley attack is replaced by a 5 Lemurian sized fireball burst.
 
 Tips:
