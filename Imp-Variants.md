@@ -9,6 +9,7 @@ The Bruiser imp is characterized by it's slightly larger size, and the fact that
 - Cannot Teleport
 
 # Ichor Imp
-The Ichor imp is a rare variant of the regular imp. characterized by it's yellow eye and sickly appearance, the Ichor imp applies Blight instead of Bleed with it's attack.
+The Ichor imp is a rare variant of the regular imp. characterized by it's yellow eye and sickly appearance, all attacks from an Ichor imp applies the Pulverized debuff, reducing armor by 60 points.
+Alongisde this, it has a 50% chance of inflicting bleed.
 - 5% Spawn Chance
 - 10 Armor
