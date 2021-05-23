@@ -31,7 +31,7 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 * [Clay Dunestrider](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Clay-Dunestrider-Variants)
 * [Grandparent](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Grandparent-Variants)
 * Grovetender
-* Imp Overlord
+* [Imp Overlord](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Imp-Overlord-Variants)
 * Magma Worm
 * Overloading Worm
 * [Scavenger](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Scavenger-Variants)
