@@ -51,3 +51,4 @@ The Modded Enemy list lists enemies that require a mod to appear, clicking the (
 # Other Variants
 * [Queen's Gland Beetle Guards](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Queen's-Gland-Beetle-Guard-Variants)
 * [Squid Turret](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Squid-Turret-Variants)
+* [Empathy Cores](https://github.com/Nebby1999/MonsterVariantsPlus/wiki/Solus-Probe-Variants)
